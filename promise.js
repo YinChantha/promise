@@ -4,6 +4,9 @@ function fetchData() {
         .then(data => {
             console.log("Data:", data);
         })
+        .catch(error => {
+            console.error("Error fetching data:", error);
+        });
 }
 
 fetchData();
